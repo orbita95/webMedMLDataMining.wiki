@@ -25,3 +25,6 @@ https://www.researchgate.net/publication/284749450_Mining_Semantic_Web_Data_Usin
 
 como funciona o algoritmo de cluster k means
 http://www.diegonogare.net/2015/08/entendendo-como-funciona-o-algoritmo-de-cluster-k-means/
+
+Web Search Result Clustering based on Heuristic Search and k-means
+https://arxiv.org/ftp/arxiv/papers/1508/1508.02552.pdf
