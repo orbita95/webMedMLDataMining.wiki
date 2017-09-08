@@ -11,3 +11,17 @@ https://en.wikipedia.org/wiki/Okapi_BM25
 
 usando Ml com textos
 http://mlweb.loria.fr/demos/mljs-tutorial-clustering.html
+
+Data mining algorithms
+https://www.devteam.space/blog/top-10-data-mining-algorithms/
+
+Clustering web pages
+https://is.muni.cz/th/396436/fi_b/bt.pdf
+
+A Survey on K-means Clustering and Web-Text Mining
+https://www.ijsr.net/archive/v5i4/NOV162776.pdf
+
+https://www.researchgate.net/publication/284749450_Mining_Semantic_Web_Data_Using_K-means_Clustering_Algorithm
+
+como funciona o algoritmo de cluster k means
+http://www.diegonogare.net/2015/08/entendendo-como-funciona-o-algoritmo-de-cluster-k-means/
