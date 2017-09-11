@@ -28,3 +28,6 @@ http://www.diegonogare.net/2015/08/entendendo-como-funciona-o-algoritmo-de-clust
 
 Web Search Result Clustering based on Heuristic Search and k-means
 https://arxiv.org/ftp/arxiv/papers/1508/1508.02552.pdf
+
+Algoritmos de full textsearch
+TF-IDF, Okapi BM-25, and relevance scoring in general) and the next one (on inverted indices) describe the basic concepts behind full-text search.
