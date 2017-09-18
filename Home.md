@@ -37,3 +37,6 @@ https://plot.ly/scikit-learn/document-clustering/
 
 kmeans implementation
 http://stevemacn.github.io/tutorials/docs/cmeans.html
+
+what the best clusterization for text
+https://www.researchgate.net/post/What_is_the_best_algorithm_for_Text_Clustering
