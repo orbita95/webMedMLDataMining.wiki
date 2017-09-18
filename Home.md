@@ -31,3 +31,6 @@ https://arxiv.org/ftp/arxiv/papers/1508/1508.02552.pdf
 
 Algoritmos de full textsearch
 TF-IDF, Okapi BM-25, and relevance scoring in general) and the next one (on inverted indices) describe the basic concepts behind full-text search.
+
+Clustering Text Documents using K-Means in Scikit-learn with python
+https://plot.ly/scikit-learn/document-clustering/
