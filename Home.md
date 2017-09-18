@@ -34,3 +34,6 @@ TF-IDF, Okapi BM-25, and relevance scoring in general) and the next one (on inve
 
 Clustering Text Documents using K-Means in Scikit-learn with python
 https://plot.ly/scikit-learn/document-clustering/
+
+kmeans implementation
+http://stevemacn.github.io/tutorials/docs/cmeans.html
