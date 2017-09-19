@@ -44,3 +44,6 @@ https://www.researchgate.net/post/What_is_the_best_algorithm_for_Text_Clustering
 http://lukaszkrawczyk.eu/2015/06/26/clustering-in-javascript/
 
 clustering web text with javascript and machine learning
+
+book
+Web Mining: A Synergic Approach Resorting to Classifications and Clustering
