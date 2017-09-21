@@ -47,3 +47,6 @@ clustering web text with javascript and machine learning
 
 book
 Web Mining: A Synergic Approach Resorting to Classifications and Clustering
+
+
+http://uknowledge.uky.edu/cgi/viewcontent.cgi?article=1164&context=gradschool_theses
