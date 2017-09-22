@@ -50,3 +50,5 @@ Web Mining: A Synergic Approach Resorting to Classifications and Clustering
 
 
 http://uknowledge.uky.edu/cgi/viewcontent.cgi?article=1164&context=gradschool_theses
+
+https://imasters.com.br/artigo/4709/sql-server/data-mining-na-pratica-algoritmo-k-means/?trace=1519021197&source=single
